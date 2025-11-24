@@ -1,0 +1,7 @@
+streamlit>=1.22
+openai>=1.0.0
+pydantic
+python-dotenv
+nltk
+typing-extensions
+tqdm

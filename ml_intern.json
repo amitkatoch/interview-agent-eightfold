@@ -1,0 +1,27 @@
+{
+  "role_name": "ML Intern",
+  "levels": ["intern", "entry"],
+  "question_flow": [
+    {
+      "id": "proj_1",
+      "type": "behavioral",
+      "text": "Tell me about an ML project you worked on. What problem did you solve and how did you evaluate success?",
+      "followups": ["What metric did you choose and why?", "How did you validate your model?"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "concept_1",
+      "type": "technical",
+      "text": "Explain bias-variance tradeoff. How would you detect and mitigate high variance in a model?",
+      "followups": ["What practical steps would you take on a dataset?","What regularization methods would you use?"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "algo_1",
+      "type": "technical",
+      "text": "Explain gradient descent. What are its variants and when would you use them?",
+      "followups": ["What is learning rate scheduling?", "How do you debug training that diverges?"],
+      "difficulty": "medium"
+    }
+  ]
+}

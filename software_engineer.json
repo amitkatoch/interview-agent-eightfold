@@ -1,0 +1,47 @@
+{
+  "role_name": "Software Engineer",
+  "levels": ["entry", "mid", "senior"],
+  "question_flow": [
+    {
+      "id": "warmup_1",
+      "type": "behavioral",
+      "text": "Tell me about a time you faced a tough bug or production incident. What happened and what did you do?",
+      "followups": [
+        "What was the root cause?",
+        "How did you verify the fix?",
+        "What did you change in the process to prevent recurrence?"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "alg_1",
+      "type": "technical",
+      "text": "Describe an efficient algorithm to find the first non-repeating character in a string. Explain time and space complexity.",
+      "followups": [
+        "What data structures would you use?",
+        "Can you give a sample walkthrough with 'swiss'?"
+      ],
+      "difficulty": "easy"
+    },
+    {
+      "id": "system_1",
+      "type": "system",
+      "text": "Design a URL shortener service. Discuss data model, API, and scaling considerations.",
+      "followups": [
+        "How would you handle collisions?",
+        "How would you scale for billions of links?"
+      ],
+      "difficulty": "medium"
+    },
+    {
+      "id": "deep_1",
+      "type": "technical",
+      "text": "Implement LRU cache. Explain the eviction policy and show how you'd test it.",
+      "followups": [
+        "Why is a doubly-linked list useful here?",
+        "How would you measure performance?"
+      ],
+      "difficulty": "hard"
+    }
+  ]
+}

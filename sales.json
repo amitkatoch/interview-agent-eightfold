@@ -1,0 +1,19 @@
+{
+  "role_name": "Sales Representative",
+  "levels": ["associate", "senior"],
+  "question_flow": [
+    {
+      "id": "sales_1",
+      "type": "behavioral",
+      "text": "Describe a time you closed a difficult deal. What approach did you take?",
+      "followups": ["How did you handle objections?", "How did you measure success?"],
+      "difficulty": "easy"
+    },
+    {
+      "id": "roleplay_1",
+      "type": "roleplay",
+      "text": "I'll be a hesitant customer. Convince me to try our product with benefits and a closing ask.",
+      "followups": ["How would you tailor this to a small business?"]
+    }
+  ]
+}
